@@ -6,4 +6,4 @@ Full-stack intelligent AI platform.
 
 ---
 
-<sub>Part of [Roby's World](https://github.com/rehabalbakit-commits) · Rehab Al-Bakheet</sub>
+<sub>Part of [Rehab Al-Bakheet's portfolio](https://github.com/rehabalbakit-commits)</sub>
